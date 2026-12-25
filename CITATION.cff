@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this code, please cite it as below.
+title: Quantum battery health prediction
+type: software
+authors:
+  - family-names: Mutua
+    given-names: Alexander Mutiso
+    affiliation: Technological University Dublin
